@@ -1,0 +1,3 @@
+User-agent: *
+Disallow:
+Sitemap: https://officemain.github.io/sitemap.xml
